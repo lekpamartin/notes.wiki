@@ -22,6 +22,10 @@ type("cloud:gcp:k8s_node")
 ```bash
 type("cloud:gcp:k8s_pod")
 ```
+#### Container
+```bash
+type("cloud:gcp:k8s_container")
+```
 Apigee proxies
 ```bash
 

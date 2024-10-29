@@ -1,5 +1,5 @@
 # Database service 
-Ajouter dans la zone de management les services indirects : DB, ...
+Pour récupérer les services indirects : DB, ...
 ```bash
 "entitySelector": "type(service),toRelationships.calls(type(service),tag(key:VALUE)),agentTechnologyType(N/A)"
 ```

@@ -21,22 +21,40 @@ curl -X 'GET' \
 ## Les autres types
 VM instances 
 		
-		
+## Kubernetes
 Kubernetes clusters
-
+```bash
+type("cloud:gcp:k8s_cluster")
+```
+### Nodes
+```bash
+type("cloud:gcp:k8s_node")
+```
+### Pods
+```bash
+type("cloud:gcp:k8s_pod")
+```
 Apigee proxies
+```bash
 
+```
 App Engine applications
+```bash
 
+```
 Cloud Run revisions
 ```bash
 cloud:gcp:cloud_run_revision
 ```
 
 Cloud Composer Environments
-
+```bash
+"type": "cloud:gcp:cloud_composer_environment"
+```
 VPC Access Connectors
+```bash
 
+```
 PubSub Topics
 ```bash
 "type": "cloud:gcp:pubsub_topic"

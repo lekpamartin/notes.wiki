@@ -19,35 +19,35 @@ curl -X 'GET' \
   -H 'Authorization: Api-Token TOKEN'
 ```
 ## Les autres types
-	VM instances 
+VM instances 
 		
 		
-	Kubernetes clusters
+Kubernetes clusters
 
-	Apigee proxies
+Apigee proxies
 
-	App Engine applications
+App Engine applications
 
-	Cloud Run revisions
+Cloud Run revisions
 ```bash
 cloud:gcp:cloud_run_revision
 ```
 
-	Cloud Composer Environments
+Cloud Composer Environments
 
-	VPC Access Connectors
+VPC Access Connectors
 
-	PubSub Topics
+PubSub Topics
 ```bash
 "type": "cloud:gcp:pubsub_topic"
 ```
 	
-	Google instance group
+Google instance group
 ```bash
 "type": "cloud:gcp:instance_group"
 ```
 		
-	Google autoscaler
+Google autoscaler
 ```bash
 "type": "cloud:gcp:autoscaler"
 ```

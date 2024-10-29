@@ -36,12 +36,12 @@ App Engine applications
 ```
 Cloud Run revisions
 ```bash
-cloud:gcp:cloud_run_revision
+type("cloud:gcp:cloud_run_revision")
 ```
 
 Cloud Composer Environments
 ```bash
-"type": "cloud:gcp:cloud_composer_environment"
+type("cloud:gcp:cloud_composer_environment")
 ```
 VPC Access Connectors
 ```bash

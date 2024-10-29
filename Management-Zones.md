@@ -18,3 +18,36 @@ curl -X 'GET' \
   -H 'accept: application/json; charset=utf-8' \
   -H 'Authorization: Api-Token TOKEN'
 ```
+## Les autres types
+	VM instances 
+		
+		
+	Kubernetes clusters
+
+	Apigee proxies
+
+	App Engine applications
+
+	Cloud Run revisions
+```bash
+cloud:gcp:cloud_run_revision
+```
+
+	Cloud Composer Environments
+
+	VPC Access Connectors
+
+	PubSub Topics
+```bash
+"type": "cloud:gcp:pubsub_topic"
+```
+	
+	Google instance group
+```bash
+"type": "cloud:gcp:instance_group"
+```
+		
+	Google autoscaler
+```bash
+"type": "cloud:gcp:autoscaler"
+```

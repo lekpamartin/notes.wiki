@@ -1,28 +1,30 @@
+# Entity selector
+
 # Database service 
 Pour récupérer les services indirects : DB, ...
 ```bash
 "entitySelector": "type(service),toRelationships.calls(type(service),tag(key:VALUE)),agentTechnologyType(N/A)"
 ```
 
-# GCP
+## GCP
 
-## Les types
+### Les types
 VM instances 
 		
-## Kubernetes
+### Kubernetes
 Kubernetes clusters
 ```bash
 type("cloud:gcp:k8s_cluster")
 ```
-### Nodes
+#### Nodes
 ```bash
 type("cloud:gcp:k8s_node")
 ```
-### Pods
+#### Pods
 ```bash
 type("cloud:gcp:k8s_pod")
 ```
-#### Container
+##### Container
 ```bash
 type("cloud:gcp:k8s_container")
 ```
@@ -62,7 +64,7 @@ Google autoscaler
 "type": "cloud:gcp:autoscaler"
 ```
 
-## Exemple : Cloud Run
+### Exemple : Cloud Run
 Ajouter dans la zone de management d'un projet GCP les instances Cloud Run : cloud:gcp:cloud_run_revision
 ```bash
 "entitySelector": "type("cloud:gcp:cloud_run_revision"),fromRelationships.isChildOf(<entitySelector pour selectionner le projet>)"
